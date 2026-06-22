@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.cache/
+output/
+*.step
+*.stl
+*.dxf
+.DS_Store
